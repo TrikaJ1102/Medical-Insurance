@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Medical_Insurance_Charges_Prediction_Using_KNN_Model
 
 1) Problem Statement: 
@@ -20,3 +21,6 @@ Evaluated model performance using metrics like R2_Score & Adjusted R2 Score on b
 
 
 #### added new line
+=======
+# Medical-Insurance
+>>>>>>> 684b52968e5e3a5ecff29fd617cf590455a88112
